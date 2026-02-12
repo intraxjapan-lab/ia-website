@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akio Iwaki - プロフィール</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Great+Vibes&family=Tangerine:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <h1 class="logo">Akio Iwaki</h1>
+                <div class="nav-right">
+                    <ul class="nav-links">
+                        <li><a href="#profile"><span class="lang-ja">プロフィール</span><span class="lang-en">Profile</span></a></li>
+                        <li><a href="#achievements"><span class="lang-ja">経歴</span><span class="lang-en">Career</span></a></li>
+                        <li><a href="#gallery"><span class="lang-ja">ギャラリー</span><span class="lang-en">Gallery</span></a></li>
+                        <li><a href="#contact"><span class="lang-ja">連絡先</span><span class="lang-en">Contact</span></a></li>
+                    </ul>
+                    <button class="lang-toggle" onclick="toggleLanguage()">
+                        <span class="lang-ja">EN</span>
+                        <span class="lang-en">日本語</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ヒーローセクション -->
+        <section class="hero">
+            <div class="hero-background">
+                <img src="静物2.jpg" alt="Background artwork" class="hero-bg-image">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <h2>
+                        <span class="lang-ja">画家・アーティスト</span>
+                        <span class="lang-en">Painter & Artist</span>
+                    </h2>
+                    <h1 class="signature-name">Akio Iwaki</h1>
+                    <p class="japanese-name">岩城 章夫</p>
+                    <p class="subtitle">
+                        <span class="lang-ja">油彩画・トロンプルイユ技法を専門とする画家</span>
+                        <span class="lang-en">Oil Painter specializing in Trompe-l'œil technique</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- プロフィールセクション -->
+        <section id="profile" class="profile">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="lang-ja">プロフィール</span>
+                    <span class="lang-en">Profile</span>
+                </h2>
+                <div class="profile-content">
+                    <div class="profile-image-container">
+                        <img src="2015.2.28180x180mm_sRGB.jpg" alt="Akio Iwaki" class="profile-image">
+                        <p class="image-caption">
+                            <span class="lang-ja">画家 Akio Iwaki</span>
+                            <span class="lang-en">Painter Akio Iwaki</span>
+                        </p>
+                    </div>
+                    
+                    <div class="profile-details">
+                        <div class="profile-info">
+                            <h3>
+                                <span class="lang-ja">基本情報</span>
+                                <span class="lang-en">Basic Information</span>
+                            </h3>
+                            <table class="info-table">
+                                <tr>
+                                    <td class="label">
+                                        <span class="lang-ja">名前：</span>
+                                        <span class="lang-en">Name:</span>
+                                    </td>
+                                    <td>Akio Iwaki（岩城 章夫）</td>
+                                </tr>
+                                <tr>
+                                    <td class="label">
+                                        <span class="lang-ja">住所：</span>
+                                        <span class="lang-en">Address:</span>
+                                    </td>
+                                    <td>
+                                        <span class="lang-ja">〒689-0405<br>鳥取県鳥取市鹿野町中園166</span>
+                                        <span class="lang-en">166 Nakazono, Shikano-cho, Tottori-shi,<br>Tottori 689-0405, Japan</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="label">
+                                        <span class="lang-ja">専門：</span>
+                                        <span class="lang-en">Specialty:</span>
+                                    </td>
+                                    <td>
+                                        <span class="lang-ja">油彩画、トロンプルイユ技法</span>
+                                        <span class="lang-en">Oil Painting, Trompe-l'œil technique</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="label">
+                                        <span class="lang-ja">所属：</span>
+                                        <span class="lang-en">Affiliation:</span>
+                                    </td>
+                                    <td>
+                                        <span class="lang-ja">無所属（独立アーティスト）</span>
+                                        <span class="lang-en">Independent Artist</span>
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+
+                        <div class="profile-description">
+                            <h3>
+                                <span class="lang-ja">経歴</span>
+                                <span class="lang-en">Biography</span>
+                            </h3>
+                            <div class="lang-ja">
+                                <p>1974年、熊本県生まれ。1996年に東京藝術大学美術学部絵画科に入学し、本格的に絵画の道を歩み始める。2000年に同大学を卒業後、2005年に鳥取県にアトリエを設立。</p>
+                                <p>2010年には古典技法研究のため欧州に渡り、イタリア・フィレンツェにて絵画修復技法を学ぶ。帰国後、トロンプルイユ（だまし絵）技法や古典技法を用いた独自の表現を追求し、国内各地で個展を開催。</p>
+                                <p>現在は鳥取を拠点に、写実絵画の可能性を追求しながら、精力的な制作活動を続けている。</p>
+                            </div>
+                            <div class="lang-en">
+                                <p>Born in Kumamoto Prefecture in 1974. Entered Tokyo University of the Arts, Department of Painting in 1996, embarking on a serious path in painting. After graduating in 2000, established an atelier in Tottori Prefecture in 2005.</p>
+                                <p>In 2010, traveled to Europe to study classical techniques, learning painting restoration techniques in Florence, Italy. After returning to Japan, pursued unique expressions using trompe-l'œil and classical techniques, holding solo exhibitions throughout Japan.</p>
+                                <p>Currently based in Tottori, actively pursuing the possibilities of realistic painting through vigorous creative activities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 実績セクション -->
+        <section id="achievements" class="achievements">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="lang-ja">主な経歴</span>
+                    <span class="lang-en">Career Highlights</span>
+                </h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="year">1996</div>
+                        <div class="content">
+                            <span class="lang-ja">東京藝術大学美術学部絵画科入学</span>
+                            <span class="lang-en">Enrolled in Tokyo University of the Arts, Department of Painting</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2000</div>
+                        <div class="content">
+                            <span class="lang-ja">東京藝術大学美術学部絵画科卒業</span>
+                            <span class="lang-en">Graduated from Tokyo University of the Arts, Department of Painting</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2005</div>
+                        <div class="content">
+                            <span class="lang-ja">鳥取県にアトリエを設立</span>
+                            <span class="lang-en">Established atelier in Tottori Prefecture</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2008</div>
+                        <div class="content">
+                            <span class="lang-ja">東京銀座にて初個展「静物の世界」開催</span>
+                            <span class="lang-en">First solo exhibition "World of Still Life" in Ginza, Tokyo</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2010</div>
+                        <div class="content">
+                            <span class="lang-ja">古典技法研究のため欧州研修<br>イタリア・フィレンツェにて絵画修復技法を学ぶ</span>
+                            <span class="lang-en">Studied in Europe for classical techniques research<br>Learned painting restoration techniques in Florence, Italy</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2012</div>
+                        <div class="content">
+                            <span class="lang-ja">日本美術家連盟会員となる</span>
+                            <span class="lang-en">Became member of Japan Artists Association</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2014</div>
+                        <div class="content">
+                            <span class="lang-ja">鳥取県立博物館企画展出展</span>
+                            <span class="lang-en">Exhibited at Tottori Prefectural Museum special exhibition</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2015</div>
+                        <div class="content">
+                            <span class="lang-ja">大阪・京都・神戸にて巡回個展開催</span>
+                            <span class="lang-en">Touring solo exhibitions in Osaka, Kyoto, and Kobe</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2017</div>
+                        <div class="content">
+                            <span class="lang-ja">トロンプルイユ技法による作品集刊行</span>
+                            <span class="lang-en">Published collection of Trompe-l'œil works</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2020</div>
+                        <div class="content">
+                            <span class="lang-ja">東京・名古屋・福岡にて個展「果実の詩」開催</span>
+                            <span class="lang-en">Solo exhibition "Poetry of Fruits" in Tokyo, Nagoya, and Fukuoka</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2022</div>
+                        <div class="content">
+                            <span class="lang-ja">国際芸術交流展に招待作家として出展</span>
+                            <span class="lang-en">Invited artist at International Art Exchange Exhibition</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2023</div>
+                        <div class="content">
+                            <span class="lang-ja">個展「静寂の美学」東京・大阪にて開催</span>
+                            <span class="lang-en">Solo exhibition "Aesthetics of Silence" in Tokyo and Osaka</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">2025</div>
+                        <div class="content">
+                            <span class="lang-ja">鳥取県美術館開館記念展出展<br>個展「光と影の対話」開催予定</span>
+                            <span class="lang-en">Exhibited at Tottori Prefectural Museum opening exhibition<br>Solo exhibition "Dialogue of Light and Shadow" scheduled</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 作品ギャラリーセクション -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="lang-ja">作品ギャラリー</span>
+                    <span class="lang-en">Gallery</span>
+                </h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="静物.jpg" alt="Still Life" class="gallery-image">
+                        <p class="gallery-caption">
+                            <span class="lang-ja">静物画</span>
+                            <span class="lang-en">Still Life</span>
+                        </p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="静物2.jpg" alt="Still Life 2" class="gallery-image">
+                        <p class="gallery-caption">
+                            <span class="lang-ja">静物画</span>
+                            <span class="lang-en">Still Life</span>
+                        </p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="ブドウ.jpg" alt="Grapes" class="gallery-image">
+                        <p class="gallery-caption">
+                            <span class="lang-ja">ブドウ</span>
+                            <span class="lang-en">Grapes</span>
+                        </p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="ぶどう2.jpg" alt="Grapes 2" class="gallery-image">
+                        <p class="gallery-caption">
+                            <span class="lang-ja">ブドウ</span>
+                            <span class="lang-en">Grapes</span>
+                        </p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="りんご.jpg" alt="Apple" class="gallery-image">
+                        <p class="gallery-caption">
+                            <span class="lang-ja">りんご</span>
+                            <span class="lang-en">Apple</span>
+                        </p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="柘榴.jpg" alt="Pomegranate" class="gallery-image">
+                        <p class="gallery-caption">
+                            <span class="lang-ja">柘榴</span>
+                            <span class="lang-en">Pomegranate</span>
+                        </p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="杏.jpg" alt="Apricot" class="gallery-image">
+                        <p class="gallery-caption">
+                            <span class="lang-ja">杏</span>
+                            <span class="lang-en">Apricot</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 専門分野セクション -->
+        <section class="expertise">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="lang-ja">専門分野</span>
+                    <span class="lang-en">Expertise</span>
+                </h2>
+                <div class="expertise-grid">
+                    <div class="expertise-item">
+                        <h3>
+                            <span class="lang-ja">トロンプルイユ（だまし絵）</span>
+                            <span class="lang-en">Trompe-l'œil</span>
+                        </h3>
+                        <p>
+                            <span class="lang-ja">視覚的錯覚を利用した絵画技法において、国際的な評価を受けています。写実的な表現による「だまし絵」の手法を追求しています。</span>
+                            <span class="lang-en">Internationally recognized for painting techniques utilizing visual illusions. Pursuing the art of "trompe-l'œil" through realistic expression.</span>
+                        </p>
+                    </div>
+                    <div class="expertise-item">
+                        <h3>
+                            <span class="lang-ja">古典技法による油彩画</span>
+                            <span class="lang-en">Classical Oil Painting</span>
+                        </h3>
+                        <p>
+                            <span class="lang-ja">イタリア・フィレンツェでの研鑽を通じて習得した古典技法を用いた、伝統的な油彩画制作を行っています。</span>
+                            <span class="lang-en">Creating traditional oil paintings using classical techniques learned through studies in Florence, Italy.</span>
+                        </p>
+                    </div>
+                    <div class="expertise-item">
+                        <h3>
+                            <span class="lang-ja">銅板油彩画</span>
+                            <span class="lang-en">Oil on Copper Panel</span>
+                        </h3>
+                        <p>
+                            <span class="lang-ja">銅板を支持体とした油彩画制作の研究を行い、独自の表現技法を確立しています。</span>
+                            <span class="lang-en">Researched oil painting on copper panels and established unique expression techniques.</span>
+                        </p>
+                    </div>
+                    <div class="expertise-item">
+                        <h3>
+                            <span class="lang-ja">静物画</span>
+                            <span class="lang-en">Still Life</span>
+                        </h3>
+                        <p>
+                            <span class="lang-ja">写実的な静物画を得意とし、国内外の展覧会において高い評価を得ています。</span>
+                            <span class="lang-en">Specializing in realistic still life paintings, receiving high acclaim at exhibitions both in Japan and abroad.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 連絡先セクション -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="lang-ja">連絡先</span>
+                    <span class="lang-en">Contact</span>
+                </h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>
+                            <span class="lang-ja">住所</span>
+                            <span class="lang-en">Address</span>
+                        </h3>
+                        <p>
+                            <span class="lang-ja">〒689-0405<br>鳥取県鳥取市鹿野町中園166</span>
+                            <span class="lang-en">166 Nakazono, Shikano-cho, Tottori-shi,<br>Tottori 689-0405, Japan</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Akio Iwaki. All rights reserved.</p>
+            <p class="footer-note">
+                <span class="lang-ja">このサイトはKremar海外取引審査用に作成されました。</span>
+                <span class="lang-en">This website was created for Kremar international transaction review.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // 言語切り替え機能
+        let currentLang = 'ja';
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'ja' ? 'en' : 'ja';
+            document.documentElement.lang = currentLang;
+            
+            // すべての言語要素を切り替え
+            const jaElements = document.querySelectorAll('.lang-ja');
+            const enElements = document.querySelectorAll('.lang-en');
+            
+            if (currentLang === 'ja') {
+                jaElements.forEach(el => el.style.display = '');
+                enElements.forEach(el => el.style.display = 'none');
+            } else {
+                jaElements.forEach(el => el.style.display = 'none');
+                enElements.forEach(el => el.style.display = '');
+            }
+        }
+
+        // 初期化：英語を非表示
+        document.addEventListener('DOMContentLoaded', function() {
+            const enElements = document.querySelectorAll('.lang-en');
+            enElements.forEach(el => el.style.display = 'none');
+        });
+    </script>
+</body>
+</html>
